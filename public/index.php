@@ -12,7 +12,7 @@ $config = require __DIR__ . '/../src/Config/config.php';
 
 <h1><?php echo $config['app_name']; ?></h1>
 
-<p>Welcome to the Medical Supplies Management System</p>
+<p>Welcome to the Medical Supplies App</p>
 
 <ul>
     <li><a href="/supplies.php">View Supplies List</a></li>
